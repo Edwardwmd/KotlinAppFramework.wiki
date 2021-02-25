@@ -1,0 +1,13 @@
+简而言之，Kotlin开发语言面世已经有了投入，在Google I / O 2017年期间，Google宣布Kotlin是用于构建Android应用的官方编程语言。从那时起Kotlin的受欢迎程度才刚刚增加。
+
+所以，Android开发的语言从Java转战Kotlin是非常有必要的，使用Kotlin开发的优点较于Java来说有以下几点：
+
+代码相对，精确性更强：花絮的时间来编写代码与理解他人的代码。
+成熟的语言与环境：自2011年创建以来，Kotlin不仅通过语言而且通过强大的工具在整个生态系统中不断发展。现在，它已无缝集成到Android Studio中，并被许多公司积极用于开发Android应用程序。
+Android Jetpack与其他库中的Kotlin支持：KTX扩展为现有的Android库添加了Kotlin语言特性，如协程，扩展函数，lambdas与命名参数。
+与Java的互操作性：可以在应用程序中将Kotlin与Java编程语言一起使用，而无需将所有代码迁移到Kotlin。
+支持多平台开发：既可以使用Kotlin开发Android，还可以开发iOS，扩展与Web应用程序。享受在平台之间共享公共代码的好处。
+代码安全：编码的代码与更好的预期性导致的错误。Kotlin编译器检测这些剩余的错误，从而使代码安全。
+易学易用：Kotlin非常容易学习，尤其是对于Java开发人员而言。
+根据Google的说法，Play商店前1000个应用中有60％以上使用Kotlin。大社区：Kotlin得到了社区的大力支持与许多贡献，该社区在全世界范围内都都在增长。
+针对Kotlin开发环境下，实现更多Android开发的框架也成为了学习景点的一部分，在Github中明目可见的Kotlin的开发框架也越来越多，所以才有了自己想在与Java语言条件下的框架在Kotlin中是如何简单使用的，此项目非常适合入门者查阅。
